@@ -1,0 +1,88 @@
+An unchecked box means that the device has not been tested.
+
+<details><summary>A5 (4BS)</summary><blockquote>
+  <details><summary>02 <i>(Temperature Sensors)</i></summary><blockquote>
+    <ul><li>[ ] A5-02-01 <i>(Temperature Sensor Range -40°C to 0°C)</i></li></ul>
+    <ul><li>[ ] A5-02-02</li></ul>
+    <ul><li>[ ] A5-02-03</li></ul>
+    <ul><li>[ ] A5-02-04</li></ul>
+    <ul><li>[x] A5-02-05</li></ul>
+    <ul><li>[ ] A5-02-06</li></ul>
+    <ul><li>[ ] A5-02-07</li></ul>
+    <ul><li>[ ] A5-02-08</li></ul>
+    <ul><li>[ ] A5-02-09</li></ul>
+    <ul><li>[ ] A5-02-0A</li></ul>
+    <ul><li>[ ] A5-02-0B</li></ul>
+    <ul><li>[ ] A5-02-10</li></ul>
+    <ul><li>[ ] A5-02-11</li></ul>
+    <ul><li>[ ] A5-02-12</li></ul>
+    <ul><li>[ ] A5-02-13</li></ul>
+    <ul><li>[ ] A5-02-14</li></ul>
+    <ul><li>[ ] A5-02-15</li></ul>
+    <ul><li>[ ] A5-02-16</li></ul>
+    <ul><li>[ ] A5-02-17</li></ul>
+    <ul><li>[ ] A5-02-18</li></ul>
+    <ul><li>[ ] A5-02-19</li></ul>
+    <ul><li>[ ] A5-02-1A</li></ul>
+    <ul><li>[ ] A5-02-1B</li></ul>
+    <ul><li>[ ] A5-02-20</li></ul>
+    <ul><li>[ ] A5-02-30</li></ul>
+  </blockquote></details>
+  <details><summary>04 <i>(Temperature and Humidity Sensor)</i></summary><blockquote>
+    <ul><li>[ ] A5-04-01</li></ul>
+    <ul><li>[x] A5-04-02</li></ul>
+    <ul><li>[ ] A5-04-03</li></ul>
+    <ul><li>[ ] A5-04-04</li></ul>
+  </blockquote></details>
+  <details><summary>06 <i>(Light Sensor)</i></summary><blockquote>
+    <ul><li>[ ] A5-06-01</li></ul>
+    <ul><li>[ ] A5-06-02</li></ul>
+  </blockquote></details>
+  <details><summary>07 <i>(Occupancy Sensor)</i></summary><blockquote>
+    <ul><li>[ ] A5-07-01</li></ul>
+    <ul><li>[ ] A5-07-02</li></ul>
+    <ul><li>[ ] A5-07-03</li></ul>
+  </blockquote></details>
+  <details><summary>12 <i>(Automated Meter Reading (AMR))</i></summary><blockquote>
+    <ul><li>[ ] A5-12-00</li></ul>
+    <ul><li>[x] A5-12-01</li></ul>
+  </blockquote></details>
+  <details><summary>13 <i>(Environmental Applications)</i></summary><blockquote>
+    <ul><li>[ ] A5-13-01</li></ul>
+  </blockquote></details>
+</blockquote></details>
+
+<details><summary>D2 (VLD)</summary><blockquote>
+  <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
+    <ul><li>[x] D2-01-0B</li></ul>
+    <ul><li>[x] D2-01-0C</li></ul>
+    <ul><li>[ ] D2-01-0F</li></ul>
+    <ul><li>[x] D2-01-12</li></ul>
+  </blockquote></details>
+  <details><summary>03 <i>(Light, Switching + Blind Control)</i></summary><blockquote>
+    <ul><li>[ ] D2-03-0A</li></ul>
+  </blockquote></details>
+  <details><summary>05 <i>(Blinds Control for Position and Angle)</i></summary><blockquote>
+    <ul><li>[x] D2-05-00</li></ul>
+  </blockquote></details>
+</blockquote></details>
+
+<details><summary>D5 (1BS)</summary><blockquote>
+  <details><summary>00 <i>(Contacts and Switches)</i></summary><blockquote>
+    <ul><li>[x] D5-00-01</li></ul>
+  </blockquote></details>
+</blockquote></details>
+
+<details><summary>F6 (RPS)</summary><blockquote>
+  <details><summary>02 <i>(Rocker Switch, 2 Rocker)</i></summary><blockquote>
+    <ul><li>[x] F6-02-01</li></ul>
+    <ul><li>[x] F6-02-02</li></ul>
+  </blockquote></details>
+  <details><summary>10 <i>(Mechanical Handle)</i></summary><blockquote>
+    <ul><li>[x] F6-10-00</li></ul>
+  </blockquote></details>
+</blockquote></details>
+
+For devices not yet supported, only the RSSI sensor is created in Home Assistant.  
+
+**Note**: If your device is not supported yet, please feel free to ask me for adding your device through the discussion panel. Or feel free to add it to *__`mapping.yaml`__* and make a pull request (see [adding new devices](https://github.com/mak-gitdev/HA_enoceanmqtt#adding-new-devices) for more details).
