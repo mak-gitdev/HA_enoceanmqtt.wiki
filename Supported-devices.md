@@ -1,6 +1,6 @@
 An unchecked box means that the device has not been tested.
 
-<details><summary>A5 (4BS)</summary><blockquote>
+<details><summary>A5 <i>(4BS)</i></summary><blockquote>
   <details><summary>02 <i>(Temperature Sensors)</i></summary><blockquote>
     <ul><li>[ ] A5-02-01 <i>(Temperature Sensor Range -40°C to 0°C)</i></li></ul>
     <ul><li>[ ] A5-02-02</li></ul>
@@ -52,7 +52,7 @@ An unchecked box means that the device has not been tested.
   </blockquote></details>
 </blockquote></details>
 
-<details><summary>D2 (VLD)</summary><blockquote>
+<details><summary>D2 <i>(VLD)</i></summary><blockquote>
   <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
     <ul><li>[x] D2-01-0B</li></ul>
     <ul><li>[x] D2-01-0C</li></ul>
@@ -67,13 +67,13 @@ An unchecked box means that the device has not been tested.
   </blockquote></details>
 </blockquote></details>
 
-<details><summary>D5 (1BS)</summary><blockquote>
+<details><summary>D5 <i>(1BS)</i></summary><blockquote>
   <details><summary>00 <i>(Contacts and Switches)</i></summary><blockquote>
     <ul><li>[x] D5-00-01</li></ul>
   </blockquote></details>
 </blockquote></details>
 
-<details><summary>F6 (RPS)</summary><blockquote>
+<details><summary>F6 <i>(RPS)</i></summary><blockquote>
   <details><summary>02 <i>(Rocker Switch, 2 Rocker)</i></summary><blockquote>
     <ul><li>[x] F6-02-01</li></ul>
     <ul><li>[x] F6-02-02</li></ul>
@@ -85,4 +85,4 @@ An unchecked box means that the device has not been tested.
 
 For devices not yet supported, only the RSSI sensor is created in Home Assistant.  
 
-**Note**: If your device is not supported yet, please feel free to ask me for adding your device through the discussion panel. Or feel free to add it to *__`mapping.yaml`__* and make a pull request (see [adding new devices](https://github.com/mak-gitdev/HA_enoceanmqtt#adding-new-devices) for more details).
+**Note**: If your device is not supported yet, please feel free to ask me for adding your device through the discussion panel. Or feel free to add it to *__`mapping.yaml`__* and make a pull request (see [adding new devices](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Contributing) for more details).
