@@ -1,6 +1,6 @@
 Welcome to the HA_enoceanmqtt wiki!
 
-This is a [Home Assistant](https://www.home-assistant.io/) overlay for [enoceanmqtt](https://github.com/embyt/enocean-mqtt).  
+HA_enoceanmqtt is a [Home Assistant](https://www.home-assistant.io/) overlay for [enoceanmqtt](https://github.com/embyt/enocean-mqtt).  
 It allows to easily have access to EnOcean devices in Home Assistant through MQTT.  
 It is based on MQTT discovery from the Home Assistant MQTT integration.  
 
