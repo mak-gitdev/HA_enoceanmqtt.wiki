@@ -32,4 +32,21 @@ Example docker command:
 ```
 sudo docker run --device=/dev/enocean -v my_docker_volume:/config makgitdev/ha_enoceanmqtt_dev-aarch64
 ```
-You can add `--debug` to enable debug messages.
+
+You can also use docker-compose as in the example below (thanks to @wallenium):
+```yaml
+<choose_a_service_name>:
+    container_name: ha_enoceanmqtt_dev
+    image: makgitdev/ha_enoceanmqtt_dev-aarch64
+    restart: unless-stopped
+    volumes:
+      - ./volumes/ha_enoceanmqtt/config:/config
+    devices:
+      - /dev/enocean:/dev/enocean
+    # This command is not needed if your conf file is located at /config/enoceanmqtt.conf as this is the default location
+    command: /config/enoceanmqtt.conf
+```
+
+You can also run with below additional options:
+- `--logfile /config/enoceanmqtt.log` to have logs generated to /config/enoceanmqtt.log
+- `--debug` to have debug messages in the log
