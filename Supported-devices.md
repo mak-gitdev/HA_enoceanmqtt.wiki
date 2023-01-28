@@ -43,6 +43,18 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-07-02</li></ul>
     <ul><li>[ ] A5-07-03</li></ul>
   </blockquote></details>
+<!--
+  <details><summary>08 <i>(Light, Temperature and Occupancy Sensor)</i></summary><blockquote>
+    <ul><li>[x] A5-08-01</li></ul>
+    <ul><li>[ ] A5-08-02</li></ul>
+    <ul><li>[ ] A5-08-03</li></ul>
+  </blockquote></details>
+-->
+<!--
+  <details><summary>10 <i>(Room Operating Panel)</i></summary><blockquote>
+    <ul><li>[x] A5-10-06</li></ul>
+  </blockquote></details>
+-->
   <details><summary>12 <i>(Automated Meter Reading (AMR))</i></summary><blockquote>
     <ul><li>[ ] A5-12-00</li></ul>
     <ul><li>[x] A5-12-01</li></ul>
@@ -56,11 +68,14 @@ An unchecked box means that the device has not been tested.
   <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
     <ul><li>[x] D2-01-0B</li></ul>
     <ul><li>[x] D2-01-0C</li></ul>
+<!--
+    <ul><li>[ ] D2-01-0E</li></ul>
+-->
     <ul><li>[x] D2-01-0F</li></ul>
     <ul><li>[x] D2-01-12</li></ul>
   </blockquote></details>
   <details><summary>03 <i>(Light, Switching + Blind Control)</i></summary><blockquote>
-    <ul><li>[ ] D2-03-0A</li></ul>
+    <ul><li>[x] D2-03-0A</li></ul>
   </blockquote></details>
   <details><summary>05 <i>(Blinds Control for Position and Angle)</i></summary><blockquote>
     <ul><li>[x] D2-05-00</li></ul>
