@@ -52,7 +52,11 @@ An unchecked box means that the device has not been tested.
 -->
 <!--
   <details><summary>10 <i>(Room Operating Panel)</i></summary><blockquote>
+    <ul><li>[ ] A5-10-03</li></ul>
+    <ul><li>[ ] A5-10-05</li></ul>
     <ul><li>[x] A5-10-06</li></ul>
+    <ul><li>[ ] A5-10-10</li></ul>
+    <ul><li>[ ] A5-10-12</li></ul>
   </blockquote></details>
 -->
   <details><summary>12 <i>(Automated Meter Reading (AMR))</i></summary><blockquote>
