@@ -66,6 +66,12 @@ An unchecked box means that the device has not been tested.
   <details><summary>13 <i>(Environmental Applications)</i></summary><blockquote>
     <ul><li>[ ] A5-13-01</li></ul>
   </blockquote></details>
+<!--
+  <details><summary>14 <i>(Multi-Func Sensor)</i></summary><blockquote>
+    <ul><li>[ ] A5-14-01</li></ul>
+    <ul><li>[ ] A5-14-0A</li></ul>
+  </blockquote></details>
+-->
 </blockquote></details>
 
 <details><summary>D2 <i>(VLD)</i></summary><blockquote>
