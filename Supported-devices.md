@@ -56,7 +56,7 @@ An unchecked box means that the device has not been tested.
   <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
     <ul><li>[x] D2-01-0B</li></ul>
     <ul><li>[x] D2-01-0C</li></ul>
-    <ul><li>[ ] D2-01-0F</li></ul>
+    <ul><li>[x] D2-01-0F</li></ul>
     <ul><li>[x] D2-01-12</li></ul>
   </blockquote></details>
   <details><summary>03 <i>(Light, Switching + Blind Control)</i></summary><blockquote>
