@@ -29,7 +29,7 @@ This indicates that the EnOcean device with EEP D5-00-01 will be mapped in Home 
   - `component` is the type of the entity
   - `name` defines the suffix that will be added after the device name to identify the entity.
     The entity name is of the form `e2m_<device_name>_<name>` where `<device_name>` is the name of the device set by the user in the device configuration file.
-  - `config` defines the MQTT discovery configuration for the entity. Refer to the [MQTT Discovery documentation](https://www.home-assistant.io/docs/mqtt/discovery/) to properly set this field.
+  - `config` defines the MQTT discovery configuration for the entity. Refer to the [MQTT Discovery documentation](https://www.home-assistant.io/integrations/mqtt#mqtt-discovery) to properly set this field.
     You will also need the [EEP documentation](http://tools.enocean-alliance.org/EEPViewer) to correctly set topics and values.  
     As enoceanmqtt interacts with the device through the device root topic `<mqtt_prefix>/<device_name>`, MQTT entities topics are derived from this device root topic.  
     Hence, `state_topic = ""`  indicates that the `state_topic` to be used is the device root topic.  
