@@ -1,6 +1,6 @@
 An unchecked box means that the device has not been tested.
 
-<details><summary>A5 <i>(4BS)</i></summary><blockquote>
+<details open><summary>A5 <i>(4BS)</i></summary><blockquote>
   <details><summary>02 <i>(Temperature Sensors)</i></summary><blockquote>
     <ul><li>[ ] A5-02-01 <i>(Temperature Sensor Range -40°C to 0°C)</i></li></ul>
     <ul><li>[ ] A5-02-02</li></ul>
@@ -74,7 +74,7 @@ An unchecked box means that the device has not been tested.
 -->
 </blockquote></details>
 
-<details><summary>D2 <i>(VLD)</i></summary><blockquote>
+<details open><summary>D2 <i>(VLD)</i></summary><blockquote>
   <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
     <ul><li>[x] D2-01-0B</li></ul>
     <ul><li>[x] D2-01-0C</li></ul>
@@ -92,13 +92,13 @@ An unchecked box means that the device has not been tested.
   </blockquote></details>
 </blockquote></details>
 
-<details><summary>D5 <i>(1BS)</i></summary><blockquote>
+<details open><summary>D5 <i>(1BS)</i></summary><blockquote>
   <details><summary>00 <i>(Contacts and Switches)</i></summary><blockquote>
     <ul><li>[x] D5-00-01</li></ul>
   </blockquote></details>
 </blockquote></details>
 
-<details><summary>F6 <i>(RPS)</i></summary><blockquote>
+<details open><summary>F6 <i>(RPS)</i></summary><blockquote>
   <details><summary>02 <i>(Rocker Switch, 2 Rocker)</i></summary><blockquote>
     <ul><li>[x] F6-02-01</li></ul>
     <ul><li>[x] F6-02-02</li></ul>
