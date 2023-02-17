@@ -43,14 +43,11 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-07-02</li></ul>
     <ul><li>[ ] A5-07-03</li></ul>
   </blockquote></details>
-<!--
   <details><summary>08 <i>(Light, Temperature and Occupancy Sensor)</i></summary><blockquote>
     <ul><li>[x] A5-08-01</li></ul>
     <ul><li>[ ] A5-08-02</li></ul>
     <ul><li>[ ] A5-08-03</li></ul>
   </blockquote></details>
--->
-<!--
   <details><summary>10 <i>(Room Operating Panel)</i></summary><blockquote>
     <ul><li>[ ] A5-10-03</li></ul>
     <ul><li>[ ] A5-10-05</li></ul>
@@ -58,29 +55,32 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-10-10</li></ul>
     <ul><li>[ ] A5-10-12</li></ul>
   </blockquote></details>
--->
   <details><summary>12 <i>(Automated Meter Reading (AMR))</i></summary><blockquote>
     <ul><li>[ ] A5-12-00</li></ul>
     <ul><li>[x] A5-12-01</li></ul>
   </blockquote></details>
   <details><summary>13 <i>(Environmental Applications)</i></summary><blockquote>
     <ul><li>[ ] A5-13-01</li></ul>
+    <ul><li>[ ] A5-13-02</li></ul>
+    <ul><li>[ ] A5-13-03</li></ul>
   </blockquote></details>
-<!--
   <details><summary>14 <i>(Multi-Func Sensor)</i></summary><blockquote>
     <ul><li>[ ] A5-14-01</li></ul>
     <ul><li>[ ] A5-14-0A</li></ul>
   </blockquote></details>
--->
+  <details><summary>20 <i>(HVAC Components)</i></summary><blockquote>
+    <ul><li>[ ] A5-20-01 (Read only, no control)</li></ul>
+    <ul><li>[ ] A5-20-04 (Read only, no control)</li></ul>
+  </blockquote></details>
 </blockquote></details>
 
 <details open><summary>D2 <i>(VLD)</i></summary><blockquote>
   <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
+    <ul><li>[ ] D2-01-0A</li></ul>
     <ul><li>[x] D2-01-0B</li></ul>
     <ul><li>[x] D2-01-0C</li></ul>
-<!--
+    <ul><li>[ ] D2-01-0D</li></ul>
     <ul><li>[ ] D2-01-0E</li></ul>
--->
     <ul><li>[x] D2-01-0F</li></ul>
     <ul><li>[x] D2-01-12</li></ul>
   </blockquote></details>
