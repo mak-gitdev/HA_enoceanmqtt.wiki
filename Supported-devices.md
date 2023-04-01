@@ -41,7 +41,7 @@ An unchecked box means that the device has not been tested.
   <details><summary>07 <i>(Occupancy Sensor)</i></summary><blockquote>
     <ul><li>[ ] A5-07-01</li></ul>
     <ul><li>[ ] A5-07-02</li></ul>
-    <ul><li>[ ] A5-07-03</li></ul>
+    <ul><li>[x] A5-07-03</li></ul>
   </blockquote></details>
   <details><summary>08 <i>(Light, Temperature and Occupancy Sensor)</i></summary><blockquote>
     <ul><li>[x] A5-08-01</li></ul>
@@ -60,9 +60,9 @@ An unchecked box means that the device has not been tested.
     <ul><li>[x] A5-12-01</li></ul>
   </blockquote></details>
   <details><summary>13 <i>(Environmental Applications)</i></summary><blockquote>
-    <ul><li>[ ] A5-13-01</li></ul>
-    <ul><li>[ ] A5-13-02</li></ul>
-    <ul><li>[ ] A5-13-03</li></ul>
+    <ul><li>[x] A5-13-01</li></ul>
+    <ul><li>[x] A5-13-02</li></ul>
+    <ul><li>[x] A5-13-03</li></ul>
   </blockquote></details>
   <details><summary>14 <i>(Multi-Func Sensor)</i></summary><blockquote>
     <ul><li>[ ] A5-14-01</li></ul>
@@ -80,7 +80,7 @@ An unchecked box means that the device has not been tested.
     <ul><li>[x] D2-01-0B</li></ul>
     <ul><li>[x] D2-01-0C</li></ul>
     <ul><li>[ ] D2-01-0D</li></ul>
-    <ul><li>[ ] D2-01-0E</li></ul>
+    <ul><li>[x] D2-01-0E</li></ul>
     <ul><li>[x] D2-01-0F</li></ul>
     <ul><li>[x] D2-01-12</li></ul>
   </blockquote></details>
