@@ -23,7 +23,7 @@ docker pull makgitdev/ha_enoceanmqtt_dev-armhf
 
 Then:
 - Mount the `/config` volume and your enocean device.
-- Adapt the [enoceanmqtt.conf.sample](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/14f03549537562a1f1f067f6844ce4b2947ddd31/standalone/enoceanmqtt.conf.sample) file in the `/config` folder to set parameters as well as devices to manage.
+- Adapt the [enoceanmqtt.conf.sample](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/docker/enoceanmqtt.conf.sample) file in the `/config` folder to set parameters as well as devices to manage.
 
 The volume mount has to point to -v /local/path/to/configfile:/config.
 Or pass a docker volume created using the `docker volume create` command.
