@@ -31,7 +31,7 @@ An unchecked box means that the device has not been tested.
   <details><summary>04 <i>(Temperature and Humidity Sensor)</i></summary><blockquote>
     <ul><li>[x] A5-04-01</li></ul>
     <ul><li>[x] A5-04-02</li></ul>
-    <ul><li>[ ] A5-04-03</li></ul>
+    <ul><li>[x] A5-04-03</li></ul>
     <ul><li>[ ] A5-04-04</li></ul>
   </blockquote></details>
   <details><summary>06 <i>(Light Sensor)</i></summary><blockquote>
