@@ -1,6 +1,6 @@
 # Using virtual buttons with Eltako FAM14
 
-**This is from the excellent post by [@tbarbette](https://github.com/tbarbette) in mak-gitdev/ha_enoceanmqtt#16 (https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16#discussioncomment-6281088).**
+**This is from the excellent post by [@tbarbette](https://github.com/tbarbette) in [mak-gitdev/ha_enoceanmqtt#16](https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16) (https://github.com/mak-gitdev/HA_enoceanmqtt/discussions/16#discussioncomment-6281088).**
 
 -------
 I've got the exact same setup.
