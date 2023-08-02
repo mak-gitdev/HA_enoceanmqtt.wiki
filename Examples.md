@@ -31,6 +31,19 @@ type = &lt;your_device_type&gt;
 Voilà !
 </details>
 
+# Finding your EnOcean transceiver Base ID
+
+<details><summary>Unfold to see this content</summary><br></br>
+Your EnOcean Base ID is reported in the MQTT integration on the ENOCEANMQTT device.<br></br>
+<br></br>
+Go to <b>Settings</b> -> <b>Devices & Services</b> -> Under <b>Mosquitto Broker</b> click on <b>xx devices</b> -> <b>ENOCEANMQTT</b>
+<br></br>
+
+
+![image](https://user-images.githubusercontent.com/73297795/204040628-564485ed-d363-492f-90bf-f1e6be9a54b4.png)
+
+</details>
+
 # Using custom mapping.yaml and/or EEP.xml file(s)
 <details><summary>Unfold to see this content</summary><br></br>
 As I don't have access to all EnOcean devices, I organized HA_enoceanmqtt so that end-users can do field tests when requesting a new device support or add new device support themselves.  
