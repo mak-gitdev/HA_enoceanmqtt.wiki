@@ -52,7 +52,7 @@ Then the user will have in Home Assistant, a device named `e2m_door_sensors_myD5
 e2m_door_sensors_myD50001
    e2m_door_sensors_myD50001_contact
    e2m_door_sensors_myD50001_rssi (automatically generated entity for the device RSSI)
-   e2m_door_sensors_myD50001_date (automatically generated entity which indicate the duration since the device sent his latest telegram)
+   e2m_door_sensors_myD50001_date (automatically generated entity indicating the elapsed time since the device sent his latest telegram)
 ```
 
 **Note**: Do not forget to make a pull request to integrate your changes.
