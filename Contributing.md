@@ -12,6 +12,8 @@ A device is defined as, for example:
             command: ""
             channel: ""
             log_learn: ""
+            direction: ""
+            answer: ""
          entities:
             - component: binary_sensor
               name: "contact"
@@ -34,7 +36,7 @@ This indicates that the EnOcean device with EEP D5-00-01 will be mapped in Home 
     As enoceanmqtt interacts with the device through the device root topic `<mqtt_prefix>/<device_name>`, MQTT entities topics are derived from this device root topic.  
     Hence, `state_topic = ""`  indicates that the `state_topic` to be used is the device root topic.  
     `state_topic = "<topic>"` would have indicated that the `state_topic` to be used is `<mqtt_prefix>/<device_name>/<topic>`.
-- `device_config` indicates the enoceanmqtt parameters that should be used for this EEP. Refer to the [enoceanmqtt documentation](https://github.com/embyt/enocean-mqtt) to properly set this field.
+- `device_config` indicates the enoceanmqtt parameters that should be used for this EEP. Refer to the [enoceanmqtt documentation](https://github.com/embyt/enocean-mqtt#list-of-device-options) to properly set this field.
 
 Considering a user adds a D5-00-01 device in the device configuration file as follow:
 ```
@@ -50,7 +52,7 @@ Then the user will have in Home Assistant, a device named `e2m_door_sensors_myD5
 e2m_door_sensors_myD50001
    e2m_door_sensors_myD50001_contact
    e2m_door_sensors_myD50001_rssi (automatically generated entity for the device RSSI)
-   e2m_door_sensors_myD50001_delete (automatically generated entity to delete the device from Home Assistant)
+   e2m_door_sensors_myD50001_date (automatically generated entity which indicate the duration since the device sent his latest telegram)
 ```
 
 **Note**: Do not forget to make a pull request to integrate your changes.
