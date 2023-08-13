@@ -1,7 +1,7 @@
 # Pairing your device
 If pairing is needed, please follow the instruction of your device regarding pairing.  
 Enoceanmqtt supports pairing through the Python EnOcean library.  
-Once your device is in pairing mode, go to `Devices and Services` in HA, select the __`ENOCEANMQTT`__ device and turn on the __`LEARN`__ switch.  
+Once your device is in pairing mode, go to <b>Settings</b> -> <b>Devices & Services</b> -> Under <b>Mosquitto Broker</b> click on <b>xx devices</b> ->, select the __`ENOCEANMQTT`__ device and turn on the __`LEARN`__ switch.  
 The pairing response will be submitted automatically.  
 Turn off the __`LEARN`__ switch once pairing is completed.  
 
