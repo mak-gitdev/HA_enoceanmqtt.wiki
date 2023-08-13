@@ -1,24 +1,50 @@
 # Pairing your device
-If pairing is needed, please follow the instruction of your device regarding pairing.  
+<details><summary>Unfold to see this content</summary><br></br>
+
+If pairing is needed, please follow the instructions of your device regarding pairing.  
 Enoceanmqtt supports pairing through the Python EnOcean library.  
 Once your device is in pairing mode, go to <b>Settings</b> -> <b>Devices & Services</b> -> Under <b>Mosquitto Broker</b> click on <b>xx devices</b> ->, select the __`ENOCEANMQTT`__ device and turn on the __`LEARN`__ switch.  
 The pairing response will be submitted automatically.  
 Turn off the __`LEARN`__ switch once pairing is completed.  
 
+### Settings
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/615d08ba-7395-4180-8638-1ede49b58ac7)
+
+### Devices & Services
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/356d3e77-7759-481e-b28f-8b71f3885859)
+
+### Under <b>Mosquitto Broker</b> click on <b>xx devices
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/cc523006-5ddd-4267-b47d-5b7fbedc22b3)
+
+### Select the __`ENOCEANMQTT`__ device
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/aa4b7d7c-bcad-42b3-bb3b-7bad67c88ad4)
+
+### Learn button
+![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/d80adbb7-847d-4830-ae33-a3a92aa66594)
+</details>
+
 # Normal usage
+<details><summary>Unfold to see this content</summary><br></br>
+
 Enoceanmqtt works as usual.  
 The Home Assistant overlay is only in charge of creating automatically and managing MQTT devices in Home Assistant.  
 At startup, all specified devices are created or updated in Home Assistant such that the user can directly interact with the device.  
 Your devices will be available in Home Assistant under the MQTT integration's devices and entities.  
+</details>
 
 # Delete your device from Home Assistant
+<details><summary>Unfold to see this content</summary><br></br>
+
 If you want to delete your device from Home Assistant:
  - Remove your device from the enoceanmqtt device configuration file. You can at this stage, restart the addon and not follow the next steps. Follow the next steps if you don't want to restart the addon
  - Browse to the devices of MQTT integration
  - Click on your device
- - Click on the delete button in the configuration section
+ - Click on the delete button in the configuration section  
+</details>
 
 # Virtual devices
+<details><summary>Unfold to see this content</summary><br></br>
+
 From version 0.1.24, support for virtual devices has been added so that HA can now act as one or more virtual devices, typically a rocker switch such as F6-02-01.  
 For example, considering your Base ID is 0xFFDA5580 and you want HA to emulate 2 rocker switches like F6-02-01, you can add in your device file:
 ```
@@ -39,4 +65,5 @@ sender  = 0xFFDA5581
 virtual = 1
 ```
 `sender` is the EnOcean address of the virtual rocker switch. It should be in the range [Base_ID...Base_ID+127].
-`virtual` is used to indicate that this is a virtual device so that it is mapped to control entities (switch, button, select, etc.) instead of status entities (binary_sensor, sensor, etc.).
+`virtual` is used to indicate that this is a virtual device so that it is mapped to control entities (switch, button, select, etc.) instead of status entities (binary_sensor, sensor, etc.).  
+</details>
