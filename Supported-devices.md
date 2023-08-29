@@ -39,7 +39,7 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-06-02</li></ul>
   </blockquote></details>
   <details><summary>07 <i>(Occupancy Sensor)</i></summary><blockquote>
-    <ul><li>[ ] A5-07-01</li></ul>
+    <ul><li>[x] A5-07-01</li></ul>
     <ul><li>[ ] A5-07-02</li></ul>
     <ul><li>[x] A5-07-03</li></ul>
   </blockquote></details>
