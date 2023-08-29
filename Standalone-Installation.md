@@ -4,19 +4,20 @@
 <br/><br/>
 
 ## Installation
-For the moment, to install it, perform the following actions:
-
-### 1- Install enoceanmqtt
- - `pip install enocean-mqtt`
-
-### 2- Install pyyaml
- - `pip install pyyaml`
-
-### 3- Install TinyDB
- - `pip install tinydb`
-
-### 4- Install the Home Assistant overlay
- - Copy the *__`enoceanmqtt/`__* folder to enoceanmqtt
+An installation [script](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/standalone/install.sh) is available.
+1. Download the script to a directory.
+1. In a terminal, go to that directory and run:
+```sh
+chmod +x install.sh
+```
+1. To know how to launch the script, run:
+```sh
+./install.sh
+```
+1. Finally, launch the script with the required arguments. For example, to install the dev version in the current directory, run:
+```sh
+./install.sh --dev ./
+```
 
 ## Configuration
 - adapt the `standalone/enoceanmqtt.conf.sample` file and put it to /etc/enoceanmqtt.conf:
