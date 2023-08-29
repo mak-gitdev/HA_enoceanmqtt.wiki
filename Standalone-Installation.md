@@ -5,16 +5,16 @@
 
 ## Installation
 An installation [script](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/standalone/install.sh) is available.
-1. Download the script to a directory.
-1. In a terminal, go to that directory and run:
+* Download the script to a directory.
+* In a terminal, go to that directory and run:
 ```sh
 chmod +x install.sh
 ```
-1. To know how to launch the script, run:
+* To know how to launch the script, run:
 ```sh
 ./install.sh
 ```
-1. Finally, launch the script with the required arguments. For example, to install the dev version in the current directory, run:
+* Finally, launch the script with the required arguments. For example, to install the dev version in the current directory, run:
 ```sh
 ./install.sh --dev ./
 ```
