@@ -1,3 +1,27 @@
+# Normal usage
+<details><summary>Unfold to see this content</summary><br></br>
+
+HA_enoceanmqtt is just an Home Assistant overlay for [enoceanmqtt](https://github.com/embyt/enocean-mqtt).   
+This overlay is in charge of automatically creating and managing your devices using MQTT devices in Home Assistant.  
+At startup, all specified devices are created or updated in Home Assistant such that you can directly interact with the device.  
+Your devices will be available in Home Assistant under the MQTT integration's devices and entities.  
+
+For enoceanmqtt to handle your device, you have to manually declare it in your configuration file or device configuration file for addon users.  
+For that, adapt the example file \([addon example file](https://github.com/mak-gitdev/HA_enoceanmqtt-addon/blob/master/addon-dev/enoceanmqtt.devices.sample), [standalone example file](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/standalone/enoceanmqtt.conf.sample), [docker example file](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/docker/enoceanmqtt.conf.sample)\).
+```
+[<your_device_name>]
+address = <your_device_address>
+rorg = <your_device_rorg>
+func = <your_device_func>
+type = <your_device_type>
+```
+<b>Your device name must not contain any spaces nor special characters with the exception of `_`, `-` and `/`.</b>   
+**Tip**: You can use `/` in your device name, e.g. `[lights/livingroom]`, to group your devices by type when exploring MQTT messages. The `/` character will be converted to `_` in the device name reported in Home Assistant (`lights_livingroom`).
+
+Refer to [Finding your device ID](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Examples#finding-your-device-id) to know how to find your device address.
+
+</details>
+
 # Pairing your device
 <details><summary>Unfold to see this content</summary><br></br>
 
@@ -21,15 +45,6 @@ Turn off the __`LEARN`__ switch once pairing is completed.
 
 ### Learn button
 ![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/d80adbb7-847d-4830-ae33-a3a92aa66594)
-</details>
-
-# Normal usage
-<details><summary>Unfold to see this content</summary><br></br>
-
-Enoceanmqtt works as usual.  
-The Home Assistant overlay is only in charge of creating automatically and managing MQTT devices in Home Assistant.  
-At startup, all specified devices are created or updated in Home Assistant such that the user can directly interact with the device.  
-Your devices will be available in Home Assistant under the MQTT integration's devices and entities.  
 </details>
 
 # Delete your device from Home Assistant
