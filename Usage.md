@@ -15,7 +15,7 @@ rorg = <your_device_rorg>
 func = <your_device_func>
 type = <your_device_type>
 ```
-<b>Your device name must not contain any spaces nor special characters with the exception of `_`, `-` and `/`.</b>   
+<b>Your device name shall contain neither spaces nor special characters, with the exception of `_`, `-` and `/`.</b>   
 **Tip**: You can use `/` in your device name, e.g. `[lights/livingroom]`, to group your devices by type when exploring MQTT messages. The `/` character will be converted to `_` in the device name reported in Home Assistant (`lights_livingroom`).
 
 Refer to [Finding your device ID](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Examples#finding-your-device-id) to know how to find your device address.
