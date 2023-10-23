@@ -6,9 +6,7 @@ A docker image is now available for the development version.
 <img src="https://raw.githubusercontent.com/mak-gitdev/HA_enoceanmqtt/master/.github/images/install_docker.svg" alt="Install Docker" width="75%"/>
 <br/><br/>
 
-You can now use HA_enoceanmqtt directly in Home Assistant as an addon, or standalone as an install on a Linux system or as a docker container (typically for those using Home Assistant container).
-
-Depending on your architecture, you can now use:
+Depending on your architecture, you can use:
 ```
 docker pull makgitdev/ha_enoceanmqtt_dev-amd64
 ```
@@ -23,7 +21,8 @@ docker pull makgitdev/ha_enoceanmqtt_dev-armhf
 
 Then:
 - Mount the `/config` volume and your enocean device.
-- Adapt the [enoceanmqtt.conf.sample](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/docker/enoceanmqtt.conf.sample) file in the `/config` folder to set parameters as well as devices to manage.
+- Adapt the [enoceanmqtt.conf.sample](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/docker/enoceanmqtt.conf.sample) file in the `/config` folder to set parameters as well as devices to manage.   
+  See [Normal Usage](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Usage#normal-usage) for more details.
 
 The volume mount has to point to -v /local/path/to/configfile:/config.
 Or pass a docker volume created using the `docker volume create` command.
