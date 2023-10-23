@@ -20,7 +20,7 @@ chmod +x install.sh
 ```
 
 ## Configuration
-- adapt the `standalone/enoceanmqtt.conf.sample` file and put it to /etc/enoceanmqtt.conf:
+- adapt the [`standalone/enoceanmqtt.conf.sample`](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/standalone/enoceanmqtt.conf.sample) file and put it to /etc/enoceanmqtt.conf:
    - Set the enocean interface port. Follow [these instructions](https://github.com/embyt/enocean-mqtt#define-persistant-device-name-for-enocean-interface) if you want to set a persistent device name for your enocean interface.
    - *`overlay = HA`* shall be added in the config section to indicate that the HA overlay is to be used.
    - *`mqtt_discovery_prefix = <prefix>`* shall also be added in the config section. where *`<prefix>`* is the MQTT prefix used for discovery. It defaults to `homeassistant` and can be configured in the Home Assistant MQTT integration as follow:
@@ -32,14 +32,13 @@ chmod +x install.sh
    - Define the MQTT broker parameters
    - Define the `mqtt_prefix`. This is the prefix which will be used to interact with your EnOcean devices.  
      EnOceanMQTT will interact with EnOcean devices through the device root topic `<mqtt_prefix>/<device_name>`.
-   - Define the devices to monitor. You only need to specify the device name, address, rorg, func and type.  
-     **Tip**: Your device name can contain `/` e.g. `[lights/livingroom]`. This allows you to group your devices by type when exploring MQTT messages.
+   - Define the devices to monitor. You only need to specify the device name, address, rorg, func and type. See [Normal Usage](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Usage#normal-usage) for more details.  
  - ensure that the MQTT broker is running
  - run `enoceanmqtt`
 
 
 ### Setup as a daemon ####
 Assuming you want this tool to run as a daemon, which gets automatically started by systemd:
- - Adapt and copy the `standalone/enoceanmqtt.service` to `/etc/systemd/system/`
+ - Adapt and copy the [`standalone/enoceanmqtt.service`](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/standalone/enoceanmqtt.service) to `/etc/systemd/system/`
  - `systemctl enable enoceanmqtt`
  - `systemctl start enoceanmqtt`
