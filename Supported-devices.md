@@ -48,8 +48,11 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-08-02</li></ul>
     <ul><li>[ ] A5-08-03</li></ul>
   </blockquote></details>
+  <details><summary>09 <i>(Gas Sensor)</i></summary><blockquote>
+    <ul><li>[x] A5-09-04</li></ul>
+  </blockquote></details>
   <details><summary>10 <i>(Room Operating Panel)</i></summary><blockquote>
-    <ul><li>[ ] A5-10-03</li></ul>
+    <ul><li>[x] A5-10-03</li></ul>
     <ul><li>[ ] A5-10-05</li></ul>
     <ul><li>[x] A5-10-06</li></ul>
     <ul><li>[ ] A5-10-10</li></ul>
@@ -72,10 +75,16 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-20-01 (Read only, no control)</li></ul>
     <ul><li>[ ] A5-20-04 (Read only, no control)</li></ul>
   </blockquote></details>
+  <details><summary>30 <i>(Digital Input)</i></summary><blockquote>
+    <ul><li>[ ] A5-30-03</li></ul>
+    <ul><li>[ ] A5-30-04</li></ul>
+  </blockquote></details>
 </blockquote></details>
 
 <details open><summary>D2 <i>(VLD)</i></summary><blockquote>
   <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
+    <ul><li>[ ] D2-01-01</li></ul>
+    <ul><li>[ ] D2-01-09</li></ul>
     <ul><li>[ ] D2-01-0A</li></ul>
     <ul><li>[x] D2-01-0B</li></ul>
     <ul><li>[x] D2-01-0C</li></ul>
