@@ -12,10 +12,10 @@ Pairing is only needed when your device needs to be controlled from Home Assista
 When pairing is needed for your device, use the following procedure:
 1. Follow the instructions of your device regarding pairing to put it in pairing mode.    
 1. Once your device is in pairing mode, go to [Settings](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#settings)
-1. -> [Devices & Services](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#devices--services)
-1. -> [Under Mosquitto Broker click on xx devices](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#under-mosquitto-broker-click-on-xx-devices)
-1. -> [Select the __`ENOCEANMQTT`__ device](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#select-the-enoceanmqtt-device)
-1. -> [Turn on the __`LEARN`__ switch](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#learn-button).  
+1. &rarr; [Devices & Services](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#devices--services)
+1. &rarr; [Under Mosquitto Broker click on xx devices](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#under-mosquitto-broker-click-on-xx-devices)
+1. &rarr; [Select the __`ENOCEANMQTT`__ device](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#select-the-enoceanmqtt-device)
+1. &rarr; [Turn on the __`LEARN`__ switch](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#learn-button).  
 
 The pairing response will be submitted automatically.  
 Do not forget to turn off the __`LEARN`__ switch once pairing is completed to avoid unwanted pairing with other devices.  
