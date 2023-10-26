@@ -1,8 +1,26 @@
-If pairing is needed, please follow the instructions of your device regarding pairing.  
-Enoceanmqtt supports pairing through the Python EnOcean library.  
-Once your device is in pairing mode, go to [Settings](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#settings) -> [Devices & Services](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#devices--services) -> [Under Mosquitto Broker click on xx devices](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#under-mosquitto-broker-click-on-xx-devices) ->, [Select the __`ENOCEANMQTT`__ device](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#select-the-enoceanmqtt-device) and [turn on the __`LEARN`__ switch](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#learn-button).  
+# Overview
+
+Pairing is automatically handled by enoceanmqtt through the Python EnOcean library.   
+Hence, except for some devices not fully supported for now, typically Eltako devices, you don't need to use DolphinView for pairing.
+
+Note also that with enoceanmqtt, pairing is not required for unidirectional sensors.   
+As those sensors broadcast their data, enoceanmqtt is able to access and decode those data without requiring to be paired to the sensor.   
+Pairing is only needed when your device needs to be controlled from Home Assistant, typically actuators, lights, etc.
+
+# Procedure
+
+When pairing is needed for your device, use the following procedure:
+1. Follow the instructions of your device regarding pairing to put it in pairing mode.    
+1. Once your device is in pairing mode, go to [Settings](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#settings)
+1. -> [Devices & Services](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#devices--services)
+1. -> [Under Mosquitto Broker click on xx devices](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#under-mosquitto-broker-click-on-xx-devices)
+1. -> [Select the __`ENOCEANMQTT`__ device](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#select-the-enoceanmqtt-device)
+1. -> [Turn on the __`LEARN`__ switch](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Pairing-your-device#learn-button).  
+
 The pairing response will be submitted automatically.  
-Turn off the __`LEARN`__ switch once pairing is completed.  
+Do not forget to turn off the __`LEARN`__ switch once pairing is completed to avoid unwanted pairing with other devices.  
+
+# Screenshots
 
 ## Settings
 ![image](https://github.com/mak-gitdev/HA_enoceanmqtt/assets/73297795/615d08ba-7395-4180-8638-1ede49b58ac7)
