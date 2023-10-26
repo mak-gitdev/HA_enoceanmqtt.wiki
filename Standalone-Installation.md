@@ -32,7 +32,7 @@ chmod +x install.sh
    - Define the MQTT broker parameters
    - Define the `mqtt_prefix`. This is the prefix which will be used to interact with your EnOcean devices.  
      EnOceanMQTT will interact with EnOcean devices through the device root topic `<mqtt_prefix>/<device_name>`.
-   - Define the devices to monitor. You only need to specify the device name, address, rorg, func and type. See [Normal Usage](https://github.com/mak-gitdev/HA_enoceanmqtt/wiki/Usage#normal-usage) for more details.  
+   - Define the devices to monitor. You only need to specify the device name, address, rorg, func and type. See [[Normal Usage]] for more details.  
  - ensure that the MQTT broker is running
  - run `enoceanmqtt`
 
