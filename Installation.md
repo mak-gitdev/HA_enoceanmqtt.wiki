@@ -1,3 +1,3 @@
-- [[Home-Assistant-Addon]]
-- [[Docker-Installation]]
-- [[Standalone-Installation]]
+- [[Home Assistant Addon]]
+- [[Docker Installation]]
+- [[Standalone Installation]]
