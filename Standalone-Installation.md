@@ -18,6 +18,7 @@ chmod +x install.sh
 ```sh
 ./install.sh --dev ./
 ```
+**IMPORTANT NOTE: There is no need for root priviledges during the install and this is strongly discouraged.**
 
 ## Configuration
 - adapt the [`standalone/enoceanmqtt.conf.sample`](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/standalone/enoceanmqtt.conf.sample) file and put it to /etc/enoceanmqtt.conf:
