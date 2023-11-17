@@ -16,7 +16,7 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-02-10</li></ul>
     <ul><li>[ ] A5-02-11</li></ul>
     <ul><li>[ ] A5-02-12</li></ul>
-    <ul><li>[ ] A5-02-13</li></ul>
+    <ul><li>[x] A5-02-13</li></ul>
     <ul><li>[ ] A5-02-14</li></ul>
     <ul><li>[ ] A5-02-15</li></ul>
     <ul><li>[ ] A5-02-16</li></ul>
