@@ -83,7 +83,7 @@ An unchecked box means that the device has not been tested.
 
 <details open><summary>D2 <i>(VLD)</i></summary><blockquote>
   <details><summary>01 <i>(Electronic Switches and Dimmers with Local Control)</i></summary><blockquote>
-    <ul><li>[ ] D2-01-01</li></ul>
+    <ul><li>[x] D2-01-01</li></ul>
     <ul><li>[x] D2-01-09</li></ul>
     <ul><li>[ ] D2-01-0A</li></ul>
     <ul><li>[x] D2-01-0B</li></ul>
