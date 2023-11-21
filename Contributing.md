@@ -56,3 +56,22 @@ e2m_door_sensors_myD50001
 ```
 
 **Note**: Do not forget to make a pull request to integrate your changes.
+
+# Testing using the addon or docker
+
+If you are using the addon or docker and want to test files other than mapping.yaml and EEP.xml, you can use the procedure described below:
+
+- In the Add-on Settings, Ensure "Watchdog" is turned off so the container isn't automatically restarted when it is stopped following an error.
+
+- Gain root access to your Home Assistant installation.
+
+- Enter the ha_enoceanmqtt container interactively using the command below:
+   > docker exec -it $(docker ps | grep ha_enoceanmqtt | cut -d" " -f 1) /bin/bash
+
+- Edit the file you'd like to modify and save. VI is the available file editor.
+
+- Exit the container
+   > exit
+
+- Restart the ha_enoceanmqtt container
+   > docker restart $(docker ps | grep ha_enoceanmqtt | cut -d" " -f 1)
