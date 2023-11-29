@@ -66,14 +66,19 @@ An unchecked box means that the device has not been tested.
     <ul><li>[x] A5-13-01</li></ul>
     <ul><li>[x] A5-13-02</li></ul>
     <ul><li>[x] A5-13-03</li></ul>
+    <ul><li>[ ] A5-13-04</li></ul>
+    <ul><li>[ ] A5-13-05</li></ul>
+    <ul><li>[ ] A5-13-06</li></ul>
   </blockquote></details>
   <details><summary>14 <i>(Multi-Func Sensor)</i></summary><blockquote>
     <ul><li>[ ] A5-14-01</li></ul>
+    <ul><li>[ ] A5-14-09</li></ul>
     <ul><li>[ ] A5-14-0A</li></ul>
   </blockquote></details>
   <details><summary>20 <i>(HVAC Components)</i></summary><blockquote>
-    <ul><li>[ ] A5-20-01 (Read only, no control)</li></ul>
-    <ul><li>[ ] A5-20-04 (Read only, no control)</li></ul>
+    <ul><li>[ ] A5-20-01 </li></ul>
+    <ul><li>[ ] A5-20-04 </li></ul>
+    <ul><li>[ ] A5-20-06 </li></ul>
   </blockquote></details>
   <details><summary>30 <i>(Digital Input)</i></summary><blockquote>
     <ul><li>[ ] A5-30-03</li></ul>
@@ -99,6 +104,15 @@ An unchecked box means that the device has not been tested.
   <details><summary>05 <i>(Blinds Control for Position and Angle)</i></summary><blockquote>
     <ul><li>[x] D2-05-00</li></ul>
   </blockquote></details>
+  <details><summary>14 <i>(Multi Function Sensors)</i></summary><blockquote>
+    <ul><li>[x] D2-14-30</li></ul>
+  </blockquote></details>
+  <details><summary>50 <i>(Heat Recovery Ventilation)</i></summary><blockquote>
+    <ul><li>[x] D2-50-00</li></ul>
+    <ul><li>[ ] D2-50-01</li></ul>
+    <ul><li>[ ] D2-50-10</li></ul>
+    <ul><li>[ ] D2-50-11</li></ul>
+  </blockquote></details>
 </blockquote></details>
 
 <details open><summary>D5 <i>(1BS)</i></summary><blockquote>
@@ -111,6 +125,9 @@ An unchecked box means that the device has not been tested.
   <details><summary>02 <i>(Rocker Switch, 2 Rocker)</i></summary><blockquote>
     <ul><li>[x] F6-02-01</li></ul>
     <ul><li>[x] F6-02-02</li></ul>
+  </blockquote></details>
+  <details><summary>04 <i>(Position Switch, Home and Office Application)</i></summary><blockquote>
+    <ul><li>[ ] F6-04-01</li></ul>
   </blockquote></details>
   <details><summary>10 <i>(Mechanical Handle)</i></summary><blockquote>
     <ul><li>[x] F6-10-00</li></ul>
