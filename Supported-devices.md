@@ -81,8 +81,8 @@ An unchecked box means that the device has not been tested.
     <ul><li>[ ] A5-20-06 </li></ul>
   </blockquote></details>
   <details><summary>30 <i>(Digital Input)</i></summary><blockquote>
-    <ul><li>[ ] A5-30-03</li></ul>
-    <ul><li>[ ] A5-30-04</li></ul>
+    <ul><li>[x] A5-30-03</li></ul>
+    <ul><li>[x] A5-30-04</li></ul>
   </blockquote></details>
 </blockquote></details>
 
