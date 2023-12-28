@@ -73,7 +73,7 @@ An unchecked box means that the device has not been tested.
   <details><summary>14 <i>(Multi-Func Sensor)</i></summary><blockquote>
     <ul><li>[ ] A5-14-01</li></ul>
     <ul><li>[ ] A5-14-09</li></ul>
-    <ul><li>[ ] A5-14-0A</li></ul>
+    <ul><li>[x] A5-14-0A</li></ul>
   </blockquote></details>
   <details><summary>20 <i>(HVAC Components)</i></summary><blockquote>
     <ul><li>[ ] A5-20-01 </li></ul>
