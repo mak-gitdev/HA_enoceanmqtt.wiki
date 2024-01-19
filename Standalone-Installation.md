@@ -8,17 +8,17 @@ An installation [script](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/devel
 * Download the script to a directory.
 * In a terminal, go to that directory and run:
 ```sh
-chmod +x install.sh
+chmod u+x install.sh
 ```
 * To know how to launch the script, run:
 ```sh
-./install.sh
+./install.sh -h
 ```
-* Finally, launch the script with the required arguments. For example, to install the dev version in the current directory, run:
+* Finally, launch the script with the required arguments. For example, to install version 0.1.28 in the current directory, run:
 ```sh
-./install.sh --dev ./
+./install.sh -v 0.1.28 -d ./
 ```
-**IMPORTANT NOTE: There is no need for root priviledges during the install and this is strongly discouraged.**
+**IMPORTANT NOTE: There is no need for root priviledges during the install. The install script displays an error and exits when the script is ran with root priviledges.**
 
 ## Configuration
 - adapt the [`standalone/enoceanmqtt.conf.sample`](https://github.com/mak-gitdev/HA_enoceanmqtt/blob/develop/standalone/enoceanmqtt.conf.sample) file and put it to /etc/enoceanmqtt.conf:
