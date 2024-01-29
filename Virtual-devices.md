@@ -6,7 +6,7 @@ address = 0xFFFFFFFF
 rorg    = 0xF6
 func    = 0x02
 type    = 0x01
-sender  = 0xFFDA5580
+sender  = 0xFFDA5581
 virtual = 1
 
 [myEmulatedRocker2]
@@ -14,7 +14,7 @@ address = 0xFFFFFFFF
 rorg    = 0xF6
 func    = 0x02
 type    = 0x01
-sender  = 0xFFDA5581
+sender  = 0xFFDA5582
 virtual = 1
 ```
 `sender` is the EnOcean address of the virtual rocker switch. It should be in the range [Base_ID...Base_ID+127].   
